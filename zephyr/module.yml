@@ -1,0 +1,4 @@
+name: hal_morsemicro
+build:
+  cmake-ext: True
+  kconfig-ext: True
